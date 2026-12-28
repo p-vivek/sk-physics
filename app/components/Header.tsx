@@ -32,7 +32,8 @@ export default function Header({ onMenuOpen }: HeaderProps) {
             </span>
 
             <span className="font-mono text-[9px] uppercase tracking-widest text-white/60">
-              Mentorship, Board & Competitive Entrance
+            Dedicated to quality education
+              {/* Mentorship, Board & Competitive Entrance */}
             </span>
           </div>
         </a>
