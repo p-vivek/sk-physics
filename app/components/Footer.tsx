@@ -10,7 +10,7 @@ export default function Footer() {
             <strong className="font-normal text-white">
               CAMPUS DESK:
             </strong>{" "}
-            +91 94140 00000
+            +91 99819 33791
           </span>
 
           <span className="text-white/20">•</span>

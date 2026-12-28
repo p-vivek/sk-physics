@@ -129,8 +129,8 @@ export default function NavigationMenu({
               </p>
 
               <p className="mt-3 font-mono text-xs text-[#adc6ff]">
-                +91 94140 00000
-                <br />
+                {/* +91 94140 00000
+                <br /> */}
                 +91 99819 33791
               </p>
             </div>
