@@ -70,7 +70,7 @@ export default function NavigationMenu({
                 PHYSICS <span className="text-[#adc6ff]">BY SK DWIVEDI</span>
               </h2>
               <p className="font-mono text-[10px] uppercase tracking-widest text-white/60">
-                Residential Academy & Research Library
+                Dedicated to quality education
               </p>
             </div>
           </div>
