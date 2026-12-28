@@ -11,11 +11,11 @@ interface NavigationMenuProps {
 
 const navigation = [
   ["01", "HOME", "#home", "ACADEMY OVERVIEW"],
-  ["02", "COURSE", "/courses", "JEE • NEET • FOUNDATION"],
-  ["03", "JOURNEY", "/journey", "PEDAGOGY & ETHOS"],
+  ["02", "JOURNEY", "/journey", "PEDAGOGY & ETHOS"],
+  ["03", "COURSE", "/courses", "JEE • NEET • FOUNDATION"],
   ["04", "HOSTEL", "/hostel", "BOYS & GIRLS RESIDENCE"],
-  ["05", "CAREER COUNSELLING", "/counselling", "1-ON-1 MENTORSHIP"],
-  ["06", "LIBRARY", "/library", "24/7 IMMERSIVE READING"],
+  ["05", "LIBRARY", "/library", "24/7 IMMERSIVE READING"],
+  ["06", "CAREER COUNSELLING", "/counselling", "1-ON-1 MENTORSHIP"],
   ["07", "TESTIMONIAL", "/testimonials", "RANKERS & PARENT REVIEWS"],
   ["08", "CONTACT US", "/contact", "ADMISSIONS & VISITS"],
 ];
@@ -121,7 +121,7 @@ export default function NavigationMenu({
               </span>
 
               <h3 className="mt-4 text-base font-semibold text-white">
-                Fulmati Sadan, Beohari (M.P.)
+                265, PHYSICS BY SK DWIVEDI
               </h3>
 
               <p className="mt-2 font-mono text-xs text-white/70">
@@ -137,23 +137,22 @@ export default function NavigationMenu({
 
             <div className="border-t border-white/10 pt-6">
               <span className="font-mono text-[11px] uppercase tracking-widest text-white/60">
-                Direct Academic Liaison
+                PHYSICS BY SK DWIVEDI
               </span>
 
               <a
                 href="mailto:admissions@skphysics.edu"
                 className="mt-3 block text-sm text-[#adc6ff] hover:text-white"
               >
-                admissions@skphysics.edu
+                physicbyskdwivedi@gmail.com
               </a>
 
               <p className="mt-4 text-xs leading-relaxed text-white/70">
-                Admissions open for JEE Main & Advanced,
-                NEET-UG and 9th–12th Foundation cohorts.
+                Admissions open.
               </p>
 
               <a
-                href="https://wa.me/919414000000"
+                href="https://wa.me/919981933791"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-5 inline-flex items-center gap-2 bg-[#adc6ff] px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#002e6a] hover:bg-white"
